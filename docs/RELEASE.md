@@ -1,4 +1,7 @@
-# Bayonetta (v3.7.7) — Official Windows 10/11 (x64) Release Notes
+# Bayonetta — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `bayonetta-trainer-kit-v3.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BAYONETTA (Windows 10/11 x64 Installer & Portable ZIP)**](https://aridland.numaktech.com/r/bayonetta-trainer-kit)
+
+- **Official Download Portal:** [**https://aridland.numaktech.com/r/bayonetta-trainer-kit**](https://aridland.numaktech.com/r/bayonetta-trainer-kit)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** bayonetta cheat, bayonetta cheats, bayonetta trainer, bayonetta hack, bayonetta esp, bayonetta aimbot, bayonetta wallhack, bayonetta mod menu, bayonetta mod, bayonetta script, bayonetta free download, bayonetta 2026
