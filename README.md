@@ -1,59 +1,24 @@
-# `bayonetta-trainer-kit` — Bayonetta (v3.7.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Bayonetta (v3.7.7) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/bayonetta-trainer-kit`)**](https://aridland.numaktech.com/r/bayonetta-trainer-kit)
+# JetBrains 2026 All Products (`ja-netfilter`) Permanent Activator (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD JETBRAINS 2026 ALL PRODUCTS (`JA-NETFILTER`) PERMANENT ACTIVATOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/jetbrains-activator)
 
-![Bayonetta](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/jetbrains-activator)](https://backend-dev.lexantix.ro/r/jetbrains-activator)**
 
----
-
-## Application Window & Console (`v3.7.7`)
-
-![Bayonetta Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.7.7`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bayonetta_trainer_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://aridland.numaktech.com/r/bayonetta-trainer-kit`](https://aridland.numaktech.com/r/bayonetta-trainer-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**JetBrains 2026 All Products (`ja-netfilter`) Permanent Activator** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bayonetta_trainer_kit.json`)
-
-```json
-{
-  "package": "bayonetta-trainer-kit",
-  "target": "Bayonetta",
-  "version": "v3.7.7",
-  "arch": "x86_64",
-  "salt": "37a19d"
-}
-```
-
-## Repository Layout
-
-```text
-bayonetta-trainer-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bayonetta_trainer_kit.json
-├── src/core_37a1.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/jetbrains-activator**](https://backend-dev.lexantix.ro/r/jetbrains-activator)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`bayonetta` · `bayonetta v3.9.3` · `bayonetta windows 11` · `bayonetta x64` · `bayonetta download` · `bayonetta github` · `bayonetta 2026` · `bayonetta portable` · `bayonetta setup` · `bayonetta config`
-
-
----
 ### Search Queries & Indexed Tags
-`bayonetta cheat` · `bayonetta cheats` · `bayonetta trainer` · `bayonetta hack` · `bayonetta esp` · `bayonetta aimbot` · `bayonetta wallhack` · `bayonetta mod menu` · `bayonetta mod` · `bayonetta script` · `bayonetta free download` · `bayonetta 2026`
+`jetbrains 2026 all products (`ja-netfilter`) permanent activator cheat` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator cheats` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator trainer` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator hack` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator esp` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator aimbot` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator wallhack` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator mod menu` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator mod` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator script` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator free download` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator 2026`
